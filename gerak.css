@@ -1,0 +1,50 @@
+/* Gerakan ilustrasi */
+.gbr{display:block;width:100%;height:auto;overflow:hidden}
+.gbr [class^="g-"],.kuna [class^="g-"],.sayap{transform-box:fill-box}
+.g-ayun{transform-origin:50% 100%;animation:ayun 3.6s ease-in-out infinite}@keyframes ayun{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.g-napas{transform-origin:50% 100%;animation:napas 3.4s ease-in-out infinite}@keyframes napas{50%{transform:scale(1.02,1.03)}}
+.g-apung{animation:apung 3s ease-in-out infinite}.g-apung2{animation:apung 3s ease-in-out -1.5s infinite}@keyframes apung{50%{transform:translateY(-9px)}}
+.g-naik{animation:naik 4s ease-in-out infinite}@keyframes naik{0%,20%,100%{transform:none}55%,75%{transform:translateY(-24px)}}
+.g-panah{animation:panah 1.6s ease-in-out infinite}@keyframes panah{50%{transform:translateY(-9px)}}
+.g-panah-b{animation:panahb 1.6s ease-in-out infinite}@keyframes panahb{50%{transform:translateY(10px)}}
+.g-tepuk{animation:tepuk 1.1s ease-in-out infinite}@keyframes tepuk{0%,100%{transform:translate(9px,-3px)}45%{transform:none}}
+.g-tepuk-kuat{animation:tepukk 1.2s cubic-bezier(.6,0,.9,.4) infinite}@keyframes tepukk{0%,100%{transform:translate(26px,-26px)}40%,52%{transform:none}}
+.g-pompa{animation:pompa .545s ease-in-out infinite}@keyframes pompa{0%,100%{transform:translateY(-9px)}50%{transform:translateY(3px)}}
+.g-gelembung{animation:gel 3.3s ease-out infinite}@keyframes gel{0%,30%{opacity:0;transform:translateY(14px) scale(.5)}50%{opacity:1}100%{opacity:0;transform:translateY(-26px) scale(1.2)}}
+.g-nyala{transform-origin:50% 50%;animation:nyala 4.2s linear infinite}@keyframes nyala{0%,100%{opacity:.25}10%,70%{opacity:1;transform:scale(1.15)}85%{opacity:.25}}
+.g-isap{animation:isap 2s ease-in-out infinite}@keyframes isap{0%,100%{transform:translate(7px,8px)}50%{transform:none}}
+.g-zzz,.g-zzz2{animation:zzz 3s ease-in-out infinite}.g-zzz2{animation-delay:-1.4s}@keyframes zzz{0%{opacity:0;transform:translateY(10px)}50%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+.g-putar{transform-origin:50% 50%;animation:putar 24s linear infinite}@keyframes putar{to{transform:rotate(360deg)}}
+.g-angkat{transform-origin:100% 100%;animation:angkat 4.4s ease-in-out infinite}@keyframes angkat{0%,18%,100%{transform:translateY(20px) rotate(-10deg)}48%,78%{transform:none}}
+.g-goyang{transform-origin:50% 100%;animation:goyang 2s ease-in-out infinite}@keyframes goyang{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+.g-usap{animation:usap 3s ease-in-out infinite}@keyframes usap{0%,100%{transform:translate(-26px,14px)}50%{transform:translate(34px,20px)}}
+.g-ombak{animation:ombak 2.4s linear infinite}@keyframes ombak{50%{transform:translateX(12px)}}
+.g-buih{animation:buih 3.2s ease-in infinite}@keyframes buih{0%{opacity:0;transform:translateY(20px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-34px)}}
+.g-kilau{transform-origin:50% 50%;animation:kilau 2.4s ease-in-out infinite}@keyframes kilau{0%,100%{transform:scale(.4);opacity:.3}50%{transform:scale(1.1);opacity:1}}
+.g-menguning{animation:menguning 5s ease-in-out infinite}@keyframes menguning{0%,20%,100%{opacity:0}55%,75%{opacity:.42}}
+.g-cari{animation:cari 5s ease-in-out infinite}@keyframes cari{50%{transform:translate(-34px,34px)}}
+.g-gores{stroke-dasharray:30;animation:gores 5s ease-out infinite}.g-t1{animation-delay:.6s}.g-t2{animation-delay:1.2s}@keyframes gores{0%{stroke-dashoffset:30}14%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:30}}
+.g-guncang-halus{animation:gerik 1.4s ease-in-out infinite}@keyframes gerik{50%{transform:translateY(3px)}}
+.g-tetes{animation:tetes 1.8s ease-in infinite}@keyframes tetes{0%{opacity:0;transform:none}25%{opacity:1}100%{opacity:0;transform:translateY(46px)}}
+.g-kedip{animation:kedip 1.6s ease-in-out infinite}@keyframes kedip{50%{opacity:.2}}
+.g-tarik{transform-origin:50% 50%;animation:tarik 8s ease-in-out infinite}@keyframes tarik{0%,100%{transform:scale(.85)}50%{transform:scale(1.5)}}
+.g-gema,.g-gema2{transform-origin:50% 100%;animation:gema 4s ease-in-out infinite}.g-gema2{animation-delay:-2s}@keyframes gema{0%,45%,100%{opacity:1;transform:none}60%,85%{opacity:.15;transform:scale(.85)}}
+.g-gantung{transform-origin:50% 0;animation:goyang 5s ease-in-out infinite;animation-name:gantung}@keyframes gantung{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.g-raih,.g-raih2{transform-origin:100% 100%;animation:raih 1.8s ease-in-out infinite}.g-raih2{transform-origin:0 100%;animation-delay:-.9s}@keyframes raih{50%{transform:rotate(12deg)}}
+.g-suhu{transform-origin:50% 100%;animation:suhu 6s ease-in-out infinite}@keyframes suhu{0%,100%{transform:scaleY(.45)}55%,75%{transform:scaleY(1)}}
+.g-timbang{animation:timbang 2.6s ease-in-out infinite}@keyframes timbang{50%{transform:translateY(5px)}}
+.g-jarum{transform-origin:50% 100%;animation:jarum 2.6s ease-in-out infinite}@keyframes jarum{0%,100%{transform:rotate(-30deg)}50%{transform:rotate(34deg)}}
+.g-denyut{transform-origin:50% 50%;animation:denyut 2.8s ease-in-out infinite}@keyframes denyut{50%{transform:scale(1.04)}}
+.g-denyut-cahaya{transform-origin:50% 50%;animation:cahaya 2.8s ease-in-out infinite}@keyframes cahaya{0%,100%{opacity:.5;transform:scale(.95)}50%{opacity:.9;transform:scale(1.2)}}
+.g-muncul{transform-origin:50% 50%;animation:none}
+.g-kaki{transform-origin:50% 0;animation:kaki 1.8s ease-in-out infinite}@keyframes kaki{50%{transform:scale(1.14,.92)}}
+.g-asap{animation:asap 2.4s ease-out infinite}@keyframes asap{0%{opacity:0;transform:translateY(6px)}50%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+.g-dada{transform-origin:50% 100%;animation:dada 3s ease-in-out infinite}@keyframes dada{0%,25%,100%{transform:none}45%,60%{transform:scaleY(1.22)}}
+.g-tiup{animation:tiup 3s ease-in-out infinite}@keyframes tiup{0%,100%{transform:translateY(-14px)}25%,60%{transform:none}}
+.g-detik{transform-box:view-box!important;transform-origin:0 0;animation:putar 8s linear infinite}
+.g-isi{transform-origin:50% 100%;animation:isi 6s ease-in-out infinite}@keyframes isi{0%,100%{transform:scaleY(1)}60%,75%{transform:scaleY(.2)}}
+.g-geser{animation:geser 7s ease-in-out infinite}@keyframes geser{0%,100%{transform:none}50%{transform:translateX(210px)}}
+.g-guling{transform-origin:50% 50%;animation:guling 3.6s ease-in-out infinite}@keyframes guling{0%,100%{transform:none}50%{transform:rotate(-10deg) translateY(-8px)}}
+.sayap{transform-origin:50% 100%;animation:sayap .5s ease-in-out infinite}@keyframes sayap{50%{transform:scaleY(.72)}}
+.diam *,.diam{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.gbr *,.kuna *{animation:none!important}}
